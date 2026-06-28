@@ -1,0 +1,12 @@
+<mvc:View controllerName="com.ui5.odata.demo.odatademo.controller.ODataDemo"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page1" title="{i18n>title}">
+        <List
+                id="_IDGenList1" headerText="Data from NorthWind Service" items="{/Products}" itemPress="onProductPress"
+                mode="SingleSelectMaster">               <!--Dynamically binds product data from the OData service.-->
+                <StandardListItem id="_IDGenStandardListItem" title="{ProductName}" type="Active" />
+        </List>
+
+    </Page>
+</mvc:View>
